@@ -1,0 +1,173 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Brendan Q. Reyes — EECS Portfolio</title>
+  <meta name="description" content="UC Berkeley EECS student Brendan Q. Reyes: systems engineering, security, machine learning, and software projects.">
+  <meta property="og:title" content="Brendan Q. Reyes — EECS Portfolio">
+  <meta property="og:description" content="UC Berkeley EECS student Brendan Q. Reyes: systems engineering, security, machine learning, and software projects.">
+  <meta property="og:type" content="website">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="layout">
+
+    <!-- Left column: stays pinned on wide screens -->
+    <aside class="sidebar">
+      <div class="intro">
+        <h1>Brendan Q. Reyes</h1>
+        <p class="role">EECS student at UC Berkeley</p>
+        <p class="lede">Building systems with an emphasis on concurrency, security, and reliable software.</p>
+      </div>
+
+      <nav class="section-nav" aria-label="Sections">
+        <ul>
+          <li><a href="#about"><span class="num">01</span>About</a></li>
+          <li><a href="#experience"><span class="num">02</span>Experience</a></li>
+          <li><a href="#projects"><span class="num">03</span>Projects</a></li>
+        </ul>
+      </nav>
+
+      <div class="sidebar-bottom">
+        <div class="education">
+          <h2 class="label accent">Education</h2>
+          <p class="muted">University of California, Berkeley · B.S. Electrical Engineering and Computer Sciences · Expected December 2027</p>
+        </div>
+
+        <ul class="contact-list">
+        <li>
+          <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M3.5 6.5 12 13l8.5-6.5" fill="none" stroke="currentColor" stroke-width="1.8"/></svg>
+          <a href="mailto:brendanreyes@berkeley.edu">brendanreyes@berkeley.edu</a>
+        </li>
+        <li>
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M20.45 20.45h-3.56v-5.57c0-1.33-.02-3.04-1.85-3.04-1.86 0-2.14 1.45-2.14 2.94v5.67H9.35V9h3.41v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28ZM5.34 7.43a2.06 2.06 0 1 1 0-4.13 2.06 2.06 0 0 1 0 4.13ZM7.12 20.45H3.56V9h3.56v11.45ZM22.22 0H1.77C.79 0 0 .77 0 1.73v20.54C0 23.23.79 24 1.77 24h20.45c.98 0 1.78-.77 1.78-1.73V1.73C24 .77 23.2 0 22.22 0Z"/></svg>
+          <a href="https://www.linkedin.com/in/brendan-reyes/">LinkedIn / Brendan Reyes</a>
+        </li>
+        <li>
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 .3a12 12 0 0 0-3.8 23.38c.6.12.83-.26.83-.57v-2.23c-3.34.73-4.04-1.42-4.04-1.42-.55-1.4-1.34-1.77-1.34-1.77-1.08-.74.09-.73.09-.73 1.2.09 1.83 1.24 1.83 1.24 1.07 1.83 2.8 1.3 3.49 1 .1-.78.42-1.31.76-1.61-2.67-.3-5.47-1.33-5.47-5.93 0-1.31.47-2.38 1.24-3.22-.14-.3-.54-1.52.1-3.18 0 0 1-.32 3.3 1.23a11.5 11.5 0 0 1 6 0c2.28-1.55 3.29-1.23 3.29-1.23.64 1.66.24 2.88.12 3.18a4.65 4.65 0 0 1 1.23 3.22c0 4.61-2.8 5.63-5.48 5.92.42.36.81 1.1.81 2.22v3.29c0 .32.21.7.82.58A12 12 0 0 0 12 .3"/></svg>
+          <a href="https://github.com/Breyes05">GitHub / Breyes05</a>
+        </li>
+      </ul>
+      </div>
+    </aside>
+
+    <!-- Right column: scrolls -->
+    <main class="content">
+
+
+      <section id="about" class="about">
+        <h2 class="label">About</h2>
+        <p>I’m Brendan, an EECS student at UC Berkeley. My projects span a Redis-compatible storage engine, encrypted file sharing, and machine learning models—connecting systems fundamentals with software that works in practice.</p>
+        <p>At Mercury Insurance, I worked on application reliability and security, and created internal AI workflow guidance adopted by three teams. I’ve also supported Berkeley students as an academic intern for CS61B, Data Structures.</p>
+        <p>My coursework includes language and compilers, computer security, computer architecture, computer graphics and imaging, data structures, artificial intelligence, and discrete math and probability.</p>
+      </section>
+
+      <section id="experience">
+        <h2 class="label">Experience</h2>
+        <article class="job">
+          <h3>Software Engineer Intern · Mercury Insurance</h3>
+          <p class="date">June–August 2026</p>
+          <p>Spent the summer on MyMercury, Mercury’s customer web app, working across its Java/Spring Boot and React stack. I fixed 51 critical and high-severity security vulnerabilities and got the builds they were breaking passing again, tracked down a front-end bug that wiped users’ home-page selections on every reload, and wrote internal guides for AI coding tools that three teams adopted, cutting their token usage in half.</p>
+          <p class="tags">Java · Spring Boot · React · Jenkins</p>
+        </article>
+        <article class="job">
+          <h3>Academic Intern · CS61B, UC Berkeley</h3>
+          <p class="date">September–December 2025</p>
+          <p>Helped teach Berkeley’s data structures course, leading students through discussion problems and helping them debug their projects in office hours and labs.</p>
+        </article>
+      </section>
+
+      <section id="projects" class="featured">
+        <h2 class="label">Featured build / A database from scratch</h2>
+        <h3 class="project-title">mini-redis-go</h3>
+        <a class="arrow-link" href="https://github.com/Breyes05/mini-redis-go">View source and design notes on GitHub <span aria-hidden="true">↗</span></a>
+
+        <div class="panel">
+          <p class="label small accent">How a write moves through the system</p>
+          <ol class="pipeline">
+            <li><span class="num">01</span>Redis client · RESP over TCP · command dispatch</li>
+            <li><span class="num">02</span>Hash key to one of 16 shards · update value and TTL</li>
+            <li><span class="num">03</span>Append to AOF · broadcast to followers · reply to client</li>
+          </ol>
+          <p class="muted">One protocol and command path reused across client traffic, startup replay, and replication. Includes lazy/active expiration and approximate LRU eviction under a memory budget.</p>
+        </div>
+
+        <div class="grid-2">
+          <div class="note">
+            <h4 class="label small accent">Why build it</h4>
+            <p>A Redis-compatible in-memory database built without an existing Redis library. The goal: understand binary-safe protocol parsing, lock contention, crash recovery, and replication—not just wire up a CRUD API.</p>
+          </div>
+          <div class="note">
+            <h4 class="label small accent">The trade-off / Concurrency</h4>
+            <p>Sixteen shards reduce contention on unrelated keys. In-process benchmarks show 1.6–2.4× higher throughput than a single lock, but no measurable end-to-end TCP improvement: syscalls and loopback overhead dominate the current workload.</p>
+          </div>
+          <div class="note">
+            <h4 class="label small accent">The bug / Replication offsets</h4>
+            <p>A follower joining an existing leader started counting from zero, so offsets never converged. Fixed by registering the follower and capturing the leader’s base offset atomically—giving both nodes the same starting point.</p>
+          </div>
+          <div class="note">
+            <h4 class="label small accent">Measured, not assumed</h4>
+            <p><strong class="stat">151,741 ops/sec</strong> at 200 concurrent clients with persistence disabled. At concurrency 50, fsync every second reached 128,284 ops/sec versus 732 with fsync on every write. Adding one follower cost roughly 10% throughput in a separate matched comparison.</p>
+          </div>
+        </div>
+
+        <p class="fine">Repository-reported runs on Apple M2 Pro, Go 1.25.3, client and server sharing one machine over loopback. These are workload-specific results, not production or cross-machine guarantees.</p>
+        <p class="fine">Next hardening steps: true write-ahead ordering, partial resynchronization, and replication acknowledgments. Memory accounting is approximate; reconnecting followers currently full-sync.</p>
+      </section>
+
+      <section>
+        <h2 class="label">More builds / Coursework</h2>
+        <article class="card">
+          <h3>Secure File Sharing System · CS161</h3>
+          <p>An end-to-end encrypted file storage system in Go, designed on the assumption that the server storing everything is hostile. Users can log in from multiple devices, store and append to files, share them through invitations, and revoke access, and the server can’t read or tamper with any of it undetected. The hard parts were keeping appends efficient regardless of file size and making revocation airtight, so a removed user’s old keys stop working. Built from password-based key derivation, symmetric encryption, HMACs, public-key encryption, and digital signatures.</p>
+          <p class="tags">Go · Cryptography · Access control</p>
+        </article>
+        <article class="card">
+          <img class="card-img" src="images/volumetric-dragon.jpg" alt="Path-traced render of a white dragon on a pedestal, breathing a beam of warm light that glows through surrounding fog" loading="lazy" width="1200" height="898">
+          <h3>Volumetric Path Tracer · CS184</h3>
+          <p>A C++ renderer that simulates how light travels through a scene. It started as a path tracer with a bounding volume hierarchy for fast ray intersection, Monte Carlo global illumination, and adaptive sampling. For our final project, a team of four, we extended it to render light passing through fog and smoke, and added bidirectional path tracing, which builds light paths from the camera and the light source at the same time.</p>
+          <p>I built the volumetric scattering with a teammate: Beer-Lambert attenuation, sampling where light scatters inside the medium, and a Henyey-Greenstein phase function so fog scatters light realistically in some directions more than others. I also worked on the camera half of the bidirectional path tracer.</p>
+          <a class="arrow-link" href="https://hgonzalez8.github.io/cs184-final-project/final/index.html" target="_blank" rel="noopener">Read the project report <span aria-hidden="true">↗</span></a>
+          <p class="tags">C++ · Ray tracing · Monte Carlo methods</p>
+        </article>
+        <article class="card">
+          <h3>Distance-Vector Router · CS168</h3>
+          <p>A routing protocol in Python, closely modeled on RIP, that lets routers discover paths to every host by trading advertisements with their neighbors. Beyond Bellman-Ford route updates and packet forwarding, it handles the ways real networks break: stale routes expire, split horizon and poison reverse stop routing loops, advertised costs are capped to prevent count-to-infinity, and triggered updates spread topology changes as soon as they happen.</p>
+          <p class="tags">Python · Networking · Routing protocols</p>
+        </article>
+        <article class="card">
+          <h3>Build Your Own World · CS61B</h3>
+          <p>A tile-based exploration game in Java, built with a partner. I wrote the procedural world generator, which turns a seed into connected rooms and winding hallways so the same seed always produces the same world, along with the save and load system and the heads-up display that describes whatever tile the mouse is over. Our standout feature is a limited-vision mode: press V and the map goes dark except for a small radius around the player. Players can also upload their own image as their avatar.</p>
+          <p class="tags">Java · Procedural generation · Game design</p>
+        </article>
+        <article class="card">
+          <h3>Neural Networks from Scratch · CS188</h3>
+          <p>A progression of models built in PyTorch, each with its own training loop: a perceptron, a regression network that learns the sine function, an MNIST handwritten-digit classifier, a recurrent network that identifies a word’s language, a convolutional network using a hand-written convolution, and scaled dot-product attention with causal masking, the core building block of transformers.</p>
+          <p class="tags">Python · PyTorch · Neural networks</p>
+        </article>
+      </section>
+
+      <footer>© 2026 Brendan Q. Reyes</footer>
+    </main>
+  </div>
+
+  <script>
+    const links = document.querySelectorAll('.section-nav a');
+    const sections = [...links].map(a => document.querySelector(a.getAttribute('href')));
+    function updateActive() {
+      const y = window.scrollY + window.innerHeight * 0.3;
+      let current = sections[0];
+      for (const s of sections) if (s.offsetTop <= y) current = s;
+      // At the very bottom of the page, the last section is the one being read
+      if (window.innerHeight + window.scrollY >= document.body.scrollHeight - 2) current = sections[sections.length - 1];
+      links.forEach(a => a.classList.toggle('active', a.getAttribute('href') === '#' + current.id));
+    }
+    window.addEventListener('scroll', updateActive, { passive: true });
+    updateActive();
+  </script>
+</body>
+</html>
