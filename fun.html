@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Bubble Room — Brendan Reyes</title>
+  <meta name="description" content="Off the clock with Brendan Reyes: music, games, cooking, sports, goals, and a room full of bubbles to pop.">
+  <meta property="og:title" content="Bubble Room — Brendan Reyes">
+  <meta property="og:type" content="website">
+  <meta property="og:description" content="Off the clock with Brendan Reyes: music, games, cooking, sports, goals, and a room full of bubbles to pop.">
+  <meta property="og:url" content="https://brendanreyes.vercel.app/fun.html">
+  <meta property="og:image" content="https://brendanreyes.vercel.app/images/og.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="theme-color" content="#1d7fd8">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="icon" href="favicon.png" sizes="32x32" type="image/png">
+  <link rel="apple-touch-icon" href="apple-touch-icon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Albert+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="fun.css">
+</head>
+<body>
+<section class="stage" aria-label="Bubble playground">
+  <canvas id="room" tabindex="0" aria-label="Bubbles bouncing around the screen. The big glossy orbs are interests you can open; the cards below have the same interests."></canvas>
+  <div class="top">
+    <div class="glass">
+      <span class="title">Bubble Room</span>
+      <a class="back" href="index.html">Back to portfolio</a>
+    </div>
+  </div>
+  <div class="intro">
+    <h1>Off the clock</h1>
+    <p id="intro-text">Grab and fling the bubbles, or tap to pop them. The big glossy ones are things I love.</p>
+  </div>
+  <div class="glass toolbar" role="toolbar" aria-label="Playground controls">
+    <span class="count" id="count">0 popped</span>
+    <button type="button" class="gel" id="add">Blow a bubble</button>
+    <button type="button" class="gel pearl" id="gravity" aria-pressed="false">Gravity</button>
+    <button type="button" class="gel pearl" id="shake">Shake</button>
+    <button type="button" class="gel pearl" id="just" aria-pressed="false">Just bubbles</button>
+    <button type="button" class="gel pearl" id="saver" aria-pressed="false">Screensaver</button>
+  </div>
+</section>
+
+<section class="list" aria-labelledby="list-title">
+  <div class="wrap">
+    <h2 id="list-title">Things I’m into</h2>
+    <div class="items" id="items"></div>
+  </div>
+</section>
+<footer>© 2026 Brendan Reyes</footer>
+
+<dialog id="dialog" aria-labelledby="card-title">
+  <div class="glass card">
+    <div class="card-orb" id="card-orb" aria-hidden="true"></div>
+    <h2 id="card-title"></h2>
+    <div id="card-text"></div>
+    <button type="button" class="gel close" id="close">Back to the bubbles</button>
+  </div>
+</dialog>
+
+<script src="fun.js"></script>
+</body>
+</html>
